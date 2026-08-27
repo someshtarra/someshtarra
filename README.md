@@ -471,22 +471,10 @@
 ## 📊 Live GitHub Analytics
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=someshtarra&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&bg_color=0d1117" alt="Somesh's GitHub Stats" width="410" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=someshtarra&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0d1117" alt="Top Languages" width="370" />
-      </td>
-    </tr>
-  </table>
-  
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=someshtarra&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=38bdf8&fire=38bdf8&currStreakNum=38bdf8&sideNums=94a3b8&sideLabels=94a3b8&dates=64748b&background=0d1117" alt="GitHub Streak" width="580" />
-  </p>
-
-  <p>
-    <i>⚡ Passionate about architecting scalable, secure cloud-native platforms, automated CI/CD pipelines, and intelligent systems.</i>
-  </p>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=someshtarra&show_icons=true&theme=transparent&hide_border=true&title_color=00F0FF&icon_color=00F0FF&text_color=c9d1d9" alt="Somesh's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=someshtarra&layout=compact&theme=transparent&hide_border=true&title_color=00F0FF&text_color=c9d1d9" alt="Top Languages" width="48%" />
 </div>
+
+<p align="center">
+  <i>⚡ Passionate about architecting scalable, secure cloud-native platforms, automated CI/CD pipelines, and intelligent systems.</i>
+</p>
