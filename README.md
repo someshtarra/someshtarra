@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/someshtarra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=DevOps+Engineering+%26+CI%2FCD+Pipelines;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+Ansible+Automation;AWS+Cloud+Architecture+%26+Security;Linux+Administration+%26+Bash+Scripting;Observability+(Prometheus+%2B+Grafana)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=DevOps+Engineering+%26+CI%2FCD+Pipelines;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+Ansible+Automation;AWS+Cloud+Architecture+%26+Security;Linux+Administration+%26+Bash+Scripting;Observability+(Prometheus+%2B+Grafana)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,58 +28,64 @@
 
 ---
 
-### 👨‍💻 Profile Overview
+## 👨‍💻 About Me
 
-```yaml
-Name: Someswararao (Somesh) Tarra
-Location: Hyderabad, India
-Role: Cloud & DevOps Engineer | Kubernetes & SRE Specialist
-Education: 
-  - M.Sc. Data Science @ VIT Vellore (CGPA: 8.60)
-  - B.Sc. Mathematics, Physics & Computer Science @ Padmavathi Degree College (CGPA: 8.50)
-Core Focus: 
-  - Kubernetes (EKS), Docker, Helm, Argo CD (GitOps), OpenShift
-  - Terraform (IaC), Ansible, Jenkins, GitHub Actions, GitLab CI (CI/CD)
-  - AWS Cloud Infrastructure, Multi-AZ VPC Architecture & DevSecOps
-  - Prometheus, Grafana, CloudWatch, Elasticsearch (Observability & Monitoring)
-  - NGINX, Kafka, RabbitMQ, Redis, PostgreSQL, MySQL
-  - Linux Systems Administration & Advanced Shell Automation
-Target Roles: Cloud Engineer, DevOps Engineer, Platform / SRE Engineer, Kubernetes Administrator
-```
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <p>Hi! I'm <b>Someswararao (Somesh) Tarra</b>, based in <b>Hyderabad, India</b>.</p>
+      <p>I have hands-on experience in <b>Linux Administration, Bash Scripting, Git/GitHub, AWS Fundamentals, Python, SQL, Data Analytics, and Machine Learning</b>.</p>
+      <p>During my internship at <b>SentinelGuard AI</b>, I engineered ML & time-series models that improved predictive accuracy by 15% and processed 5M+ records using Python and SQL.</p>
+      <p>I'm passionate about <b>automation, cloud technologies, cybersecurity, and data-driven systems</b> — building infrastructure that hosts, processes, and secures data at scale.</p>
+      <p>🎯 <i>Seeking entry-level & associate opportunities in Linux Administration, DevOps, Cloud Engineering, SRE, or Data Science roles.</i></p>
+    </td>
+    <td width="40%" valign="top">
+      <h4>📌 Quick Overview</h4>
+      <ul>
+        <li>📍 <b>Location:</b> Hyderabad, India</li>
+        <li>🎓 <b>M.Sc. Data Science:</b> VIT Vellore (CGPA: 8.60)</li>
+        <li>🎓 <b>B.Sc. MPCS:</b> Padmavathi Degree College (CGPA: 8.50)</li>
+        <li>💼 <b>Experience:</b> SentinelGuard AI (Data Science Intern)</li>
+        <li>🏅 <b>Certification:</b> Oracle Cloud AI Foundations Associate</li>
+        <li>🌱 <b>In Progress:</b> AWS Solutions Architect & CKA</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠️ End-to-End DevOps & Cloud-Native Architecture
+## 🛠️ End-to-End DevOps & Cloud-Native Architecture
 
 ```mermaid
-flowchart LR
+graph TD
     Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub / GitLab)]
     
-    subgraph CI [Continuous Integration & Quality]
-        Git -->|Webhook Trigger| Jenkins[⚙️ Jenkins / Actions]
-        Jenkins -->|Code Analysis| Sonar[🔍 SonarQube]
-        Sonar -->|Build & Test| Maven[📦 Build Artifact]
-        Maven -->|Containerize| Docker[🐳 Docker Multi-Stage]
-        Docker -->|Push Image| ECR[📦 AWS ECR / Registry]
+    subgraph CI [1. Continuous Integration & Quality]
+        Git -->|Webhook Trigger| Jenkins[⚙️ Jenkins CI / GitHub Actions]
+        Jenkins -->|Code Analysis| Sonar[🔍 SonarQube Quality Gates]
+        Sonar -->|Build & Test| Build[📦 Maven / Automated Tests]
+        Build -->|Containerize| Docker[🐳 Docker Multi-Stage Build]
+        Docker -->|Push Image| Registry[📦 Amazon ECR / Registry]
     end
     
-    subgraph CD [GitOps Continuous Delivery]
-        ECR -.-> Argo[🐙 Argo CD Engine]
+    subgraph CD [2. GitOps Continuous Delivery]
+        Registry -.-> Argo[🐙 Argo CD Engine]
         GitOpsRepo[(📁 GitOps Manifests / Helm)] --> Argo
         Argo -->|Declarative Sync / Automated Rollout| EKS[☸️ Amazon EKS Cluster]
     end
     
-    subgraph Cloud_Infra [AWS Cloud Infrastructure & Security]
-        EKS --> Pods[🚀 App Microservices]
+    subgraph AWS [3. AWS Cloud Infrastructure]
+        EKS --> Pods[🚀 App Pods / Microservices]
         ALB[⚖️ Application Load Balancer] --> Pods
-        Pods --> RDS[(🗄️ Multi-AZ RDS MySQL)]
+        Pods --> RDS[(🗄️ Multi-AZ RDS Database)]
         VPC[🛡️ Multi-AZ VPC / Security Groups / IAM] -.-> EKS
     end
     
-    subgraph Observability [Monitoring & Alerting]
-        Pods -.-> Prom[📊 Prometheus]
+    subgraph Monitoring [4. Observability & SRE]
+        Pods -.-> Prom[📊 Prometheus Metrics]
         Prom --> Graf[📈 Grafana Dashboards]
-        EKS -.-> CW[🔔 AWS CloudWatch / CloudTrail]
+        EKS -.-> CW[🔔 CloudWatch Logs & Alarms]
     end
 ```
 
