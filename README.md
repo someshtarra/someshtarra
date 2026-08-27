@@ -38,10 +38,11 @@ Education:
   - M.Sc. Data Science @ VIT Vellore (CGPA: 8.60)
   - B.Sc. Mathematics, Physics & Computer Science @ Padmavathi Degree College (CGPA: 8.50)
 Core Focus: 
-  - Kubernetes (EKS), Docker, Helm, Argo CD (GitOps)
-  - Terraform (IaC), Ansible, Jenkins, GitHub Actions (CI/CD)
-  - AWS Cloud Infrastructure, VPC Architecture & Cloud Security
-  - Prometheus, Grafana, CloudWatch (Observability & Monitoring)
+  - Kubernetes (EKS), Docker, Helm, Argo CD (GitOps), OpenShift
+  - Terraform (IaC), Ansible, Jenkins, GitHub Actions, GitLab CI (CI/CD)
+  - AWS Cloud Infrastructure, Multi-AZ VPC Architecture & DevSecOps
+  - Prometheus, Grafana, CloudWatch, Elasticsearch (Observability & Monitoring)
+  - NGINX, Kafka, RabbitMQ, Redis, PostgreSQL, MySQL
   - Linux Systems Administration & Advanced Shell Automation
 Target Roles: Cloud Engineer, DevOps Engineer, Platform / SRE Engineer, Kubernetes Administrator
 ```
@@ -86,29 +87,49 @@ flowchart LR
 
 ## 🧰 DevOps Toolchain
 
-### ☁️ Cloud & Infrastructure
+### ☁️ Cloud & Infrastructure Platforms
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,ansible" alt="Cloud & Infrastructure" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,openstack" alt="Cloud & Infrastructure" />
 </a>
 
-### 🐳 Containers & Orchestration
+### 🏗️ Infrastructure as Code & Configuration Management
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=terraform,ansible,docker" alt="Infrastructure as Code" />
+</a>
+
+### ☸️ Containers & Cloud-Native Orchestration
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,openshift" alt="Containers & Orchestration" />
 </a>
 
-### 🔄 CI/CD & Automation
+### 🔄 CI/CD, GitOps & Build Automation
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,github" alt="CI/CD & Automation" />
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,github,maven,gradle" alt="CI/CD & Automation" />
 </a>
 
-### 📊 Observability & Monitoring
+### 🌐 Web Servers, Reverse Proxies & Ingress
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nginx,apache,cloudflare" alt="Web Servers & Proxies" />
+</a>
+
+### 📊 Observability, Monitoring & Logging
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,sentry" alt="Observability & Monitoring" />
 </a>
 
-### 🔐 Security & DevSecOps
+### 📬 Message Queues, Streaming & Caching
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=kali,linux,redhat" alt="Security & DevSecOps" />
+  <img src="https://skillicons.dev/icons?i=kafka,rabbitmq,redis" alt="Message Queues & Caching" />
+</a>
+
+### 🗄️ Databases & Persistent Storage
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,mongodb,sqlite,cassandra" alt="Databases" />
+</a>
+
+### 🔐 Security, Hardening & DevSecOps
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=kali,linux,redhat,ubuntu,debian" alt="Security & DevSecOps" />
 </a>
 
 ### 🗄️ Version Control & Collaboration
@@ -116,24 +137,19 @@ flowchart LR
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket" alt="Version Control & Collaboration" />
 </a>
 
-### 🖥️ Scripting & OS
+### 🖥️ Linux Distributions & Shell Environments
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,powershell" alt="Scripting & OS" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,redhat,bash,powershell" alt="Linux & Shell" />
 </a>
 
-### 💻 Programming Languages & Frameworks
+### 💻 Programming & Scripting Languages
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,ts,js,r" alt="Programming Languages & Frameworks" />
+  <img src="https://skillicons.dev/icons?i=python,java,spring,ts,js,nodejs,r" alt="Programming Languages" />
 </a>
 
-### 🗃️ Databases & Caching
+### 🧠 Data Science, Machine Learning & MLOps
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,redis" alt="Databases & Caching" />
-</a>
-
-### 🧠 Data Science & Machine Learning
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" alt="Data Science & ML" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda" alt="Data Science & ML" />
 </a>
 
 ---
@@ -142,12 +158,16 @@ flowchart LR
 
 | Domain | Core Tools & Technologies | Practical Capabilities & Architectures |
 |---|---|---|
-| **☸️ Kubernetes & Orchestration** | Kubernetes, AWS EKS, Docker, Helm, Argo CD, Minikube | Pods, Deployments, ReplicaSets, StatefulSets, RBAC Security, Health Probes (Startup/Liveness/Readiness), Ingress NGINX, ClusterIP, NodePort, LoadBalancer, HPA Autoscaling, Node Affinity, Taints & Tolerations |
-| **🔄 CI/CD & GitOps Automation** | Jenkins, GitHub Actions, GitLab CI, Argo CD, SonarQube, Maven | Multibranch pipeline as code, automated testing, SonarQube code quality gates, Docker containerization, declarative GitOps sync, zero-downtime rolling updates & automated rollbacks |
-| **🏗️ IaC & Configuration** | Terraform, HCL, Ansible, S3 Backend, DynamoDB Locking | Modular multi-tier infrastructure provisioning, reusable modules, state locking, Ansible playbooks & roles, automated configuration management |
-| **☁️ AWS Cloud Architecture** | VPC, EC2, ALB/NLB, ASG, Multi-AZ RDS, S3, EFS, Route 53, CloudFront, IAM | Multi-AZ resilient VPC design, public/private subnets, NAT Gateway routing, SSL/TLS offloading via ACM, least-privilege IAM roles & policies, edge CDN acceleration |
-| **📊 Observability & Monitoring** | Prometheus, Grafana, AWS CloudWatch, CloudTrail | Real-time metric scraping, custom Grafana operational dashboards, PromQL alerts, CloudWatch alarms & log stream filters, CloudTrail API audit security |
-| **🐧 Linux Administration** | Ubuntu, RHEL, Amazon Linux, Bash Scripting, systemd | Shell automation, cron job scheduling, service orchestration (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), networking (`iptables`, `curl`), SSH bastion jump-hosts |
+| **☸️ Kubernetes & Orchestration** | Kubernetes, AWS EKS, Docker, Helm, Argo CD, OpenShift, Minikube | Pods, Deployments, ReplicaSets, StatefulSets, DaemonSets, RBAC Security, Health Probes (Startup/Liveness/Readiness), Ingress NGINX, ClusterIP, NodePort, LoadBalancer, HPA Autoscaling, Node Affinity, Taints & Tolerations, Pod Disruption Budgets |
+| **🔄 CI/CD & GitOps Automation** | Jenkins, GitHub Actions, GitLab CI, Argo CD, SonarQube, Maven, Gradle | Multibranch pipeline as code, automated testing, SonarQube code quality & security gates, Docker containerization, declarative GitOps sync, zero-downtime rolling updates & automated rollbacks |
+| **🏗️ IaC & Configuration Management** | Terraform, HCL, Ansible, S3 Remote Backend, DynamoDB Locking | Modular multi-tier infrastructure provisioning, reusable custom modules, state locking, Ansible playbooks & roles, automated configuration management, multi-environment deployments |
+| **☁️ AWS Cloud Architecture** | VPC, EC2, ALB/NLB, ASG, Multi-AZ RDS, S3, EFS, Route 53, CloudFront, IAM | Multi-AZ resilient VPC design, public/private subnets, NAT Gateway routing, SSL/TLS offloading via ACM, least-privilege IAM roles & policies, edge CDN acceleration, cross-region replication |
+| **🌐 Web Servers & Ingress Proxies** | NGINX, Apache, AWS ALB/NLB, Ingress-NGINX Controller, Cloudflare | Reverse proxying, SSL/TLS termination, rate limiting, load balancing algorithms, HTTP/2 & WebSocket support, URL rewriting, edge security rules |
+| **📊 Observability & Monitoring** | Prometheus, Grafana, AWS CloudWatch, CloudTrail, Elasticsearch, Sentry | Real-time metric scraping, custom Grafana operational dashboards, PromQL alerting rules, CloudWatch alarms & log stream filters, CloudTrail API audit security, distributed tracing |
+| **📬 Messaging & Caching** | Apache Kafka, RabbitMQ, Redis, AWS SQS / SNS | Event-driven decoupled architectures, high-throughput message queuing, pub/sub messaging patterns, in-memory caching, session storage management |
+| **🗄️ Database Administration** | PostgreSQL, MySQL, Amazon RDS, DynamoDB, MongoDB, Cassandra | Database schema modeling, connection pooling, indexing, replication, automated backup snapshots, multi-AZ high availability failover |
+| **🔒 DevSecOps & Security Hardening** | IAM, OIDC, RBAC, Trivy, SonarQube, Kali Linux, SSL/TLS | Container vulnerability scanning, static application security testing (SAST), secrets management, TLS encryption in transit & at rest, network security perimeters |
+| **🐧 Linux Administration** | Ubuntu, RHEL, Amazon Linux, Debian, Bash Scripting, systemd | Shell automation, cron job scheduling, service orchestration (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), networking (`iptables`, `curl`), SSH bastion jump-hosts |
 
 ---
 
