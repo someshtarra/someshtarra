@@ -1,11 +1,11 @@
 <div align="center">
 
 # ⚡ Someswararao (Somesh) Tarra ⚡
-### 🚀 Cloud & DevOps Engineer | Kubernetes & GitOps Architect | Data Scientist
+### 🚀 Cloud & DevOps Engineer | Kubernetes & GitOps Architect | SRE & Data Science
 
 <p align="center">
   <a href="https://github.com/someshtarra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=Cloud+Infrastructure+%26+AWS+Architecture;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+CI%2FCD+Automation;Linux+Administration+%26+Bash+Scripting;Data+Science+%26+Machine+Learning" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=DevOps+Engineering+%26+CI%2FCD+Pipelines;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+Ansible+Automation;AWS+Cloud+Architecture+%26+Security;Linux+Administration+%26+Bash+Scripting;Observability+(Prometheus+%2B+Grafana)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -33,46 +33,58 @@
 ```yaml
 Name: Someswararao (Somesh) Tarra
 Location: Hyderabad, India
-Role: Cloud & DevOps Engineer | Data Scientist
+Role: Cloud & DevOps Engineer | Kubernetes & SRE Specialist
 Education: 
   - M.Sc. Data Science @ VIT Vellore (CGPA: 8.60)
   - B.Sc. Mathematics, Physics & Computer Science @ Padmavathi Degree College (CGPA: 8.50)
-Core Focus: AWS Cloud, Kubernetes (EKS), Argo CD (GitOps), Terraform (IaC), CI/CD, Linux Systems
+Core Focus: 
+  - Kubernetes (EKS), Docker, Helm, Argo CD (GitOps)
+  - Terraform (IaC), Ansible, Jenkins, GitHub Actions (CI/CD)
+  - AWS Cloud Infrastructure, VPC Architecture & Cloud Security
+  - Prometheus, Grafana, CloudWatch (Observability & Monitoring)
+  - Linux Systems Administration & Advanced Shell Automation
 Target Roles: Cloud Engineer, DevOps Engineer, Platform / SRE Engineer, Kubernetes Administrator
 ```
 
 ---
 
-### 🛠️ Architecture & DevOps Workflow
+### 🛠️ End-to-End DevOps & Cloud-Native Architecture
 
 ```mermaid
 flowchart LR
-    Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub Repo)]
+    Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub / GitLab)]
     
-    subgraph CI [Continuous Integration]
-        Git -->|Trigger| Jenkins[⚙️ Jenkins / Actions]
-        Jenkins -->|Build & Test| Tests[🧪 Automated Tests]
-        Tests -->|Package| Docker[🐳 Docker Image]
-        Docker -->|Push| ECR[📦 Container Registry]
+    subgraph CI [Continuous Integration & Code Quality]
+        Git -->|Webhook Trigger| Jenkins[⚙️ Jenkins / Actions]
+        Jenkins -->|Code Analysis| Sonar[🔍 SonarQube]
+        Sonar -->|Build & Test| Maven[📦 Build Artifact]
+        Maven -->|Containerize| Docker[🐳 Docker Multi-Stage]
+        Docker -->|Push Image| ECR[📦 AWS ECR / Registry]
     end
     
-    subgraph GitOps [Continuous Delivery]
-        ECR -.-> Argo[🐙 Argo CD]
-        GitOpsRepo[(📁 GitOps Manifests)] --> Argo
-        Argo -->|Declarative Sync| EKS[☸️ Amazon EKS Cluster]
+    subgraph CD [GitOps Continuous Delivery]
+        ECR -.-> Argo[🐙 Argo CD Engine]
+        GitOpsRepo[(📁 GitOps Manifests / Helm)] --> Argo
+        Argo -->|Declarative Sync / Automated Rollout| EKS[☸️ Amazon EKS Cluster]
     end
     
-    subgraph AWS_Cloud [AWS Cloud Infrastructure]
-        EKS --> Pods[🚀 App Pods / Microservices]
+    subgraph Cloud_Infra [AWS Cloud Infrastructure & Security]
+        EKS --> Pods[🚀 App Microservices]
         ALB[⚖️ Application Load Balancer] --> Pods
         Pods --> RDS[(🗄️ Multi-AZ RDS MySQL)]
-        VPC[🛡️ Multi-AZ VPC / Security Groups] -.-> EKS
+        VPC[🛡️ Multi-AZ VPC / Security Groups / IAM] -.-> EKS
+    end
+    
+    subgraph Observability [Monitoring & Alerting]
+        Pods -.-> Prom[📊 Prometheus]
+        Prom --> Graf[📈 Grafana Dashboards]
+        EKS -.-> CW[🔔 AWS CloudWatch / CloudTrail]
     end
 ```
 
 ---
 
-## ⚡ Technical Skills & Stack
+## ⚡ Technical Skills & DevOps Arsenal
 
 <div align="center">
 
@@ -84,41 +96,68 @@ flowchart LR
   <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
   <img src="https://img.shields.io/badge/GitOps-000000?style=for-the-badge&logo=git&logoColor=white" alt="GitOps" />
+  <img src="https://img.shields.io/badge/Containerd-575757?style=for-the-badge&logo=containerd&logoColor=white" alt="Containerd" />
+  <img src="https://img.shields.io/badge/Minikube-326CE5?style=for-the-badge&logo=minikube&logoColor=white" alt="Minikube" />
 </p>
 
-### ☁️ AWS Cloud & Infrastructure
+### 🔄 CI/CD Automation & Build Tools
+<p>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Nexus-1B1C1D?style=for-the-badge&logo=sonatype&logoColor=white" alt="Nexus" />
+  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+### 🏗️ Infrastructure as Code & Configuration Management
+<p>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+</p>
+
+### ☁️ AWS Cloud Platform & Networking
 <p>
   <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS_CLI-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS CLI" />
   <img src="https://img.shields.io/badge/AWS_VPC-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="VPC" />
   <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="EC2" />
   <img src="https://img.shields.io/badge/Elastic_Load_Balancing-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="ALB" />
   <img src="https://img.shields.io/badge/Auto_Scaling-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="ASG" />
   <img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazon-rds&logoColor=white" alt="RDS" />
   <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white" alt="S3" />
-  <img src="https://img.shields.io/badge/Amazon_Route_53-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="Route 53" />
-  <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white" alt="CloudWatch" />
+  <img src="https://img.shields.io/badge/Amazon_EFS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="EFS" />
+  <img src="https://img.shields.io/badge/Route_53-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="Route 53" />
+  <img src="https://img.shields.io/badge/CloudFront_CDN-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="CloudFront" />
   <img src="https://img.shields.io/badge/AWS_IAM-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="IAM" />
 </p>
 
-### 🏗️ Infrastructure as Code & CI/CD
+### 📊 Observability, Monitoring & Logging
 <p>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white" alt="CloudWatch" />
+  <img src="https://img.shields.io/badge/AWS_CloudTrail-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="CloudTrail" />
 </p>
 
-### 🐧 Linux Administration & Systems
+### 🐧 Linux Administration & Systems Engineering
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Linux_Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/GNU_Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat" />
   <img src="https://img.shields.io/badge/SSH_%2F_SCP-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="SSH" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
+  <img src="https://img.shields.io/badge/systemd-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="systemd" />
 </p>
 
-### 💻 Programming & Databases
+### 💻 Programming Languages & Databases
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -139,6 +178,19 @@ flowchart LR
 </p>
 
 </div>
+
+---
+
+## 🧩 DevOps Core Competencies Matrix
+
+| Domain | Core Tools & Technologies | Practical Capabilities & Architectures |
+|---|---|---|
+| **☸️ Kubernetes & Orchestration** | Kubernetes, AWS EKS, Docker, Helm, Argo CD, Minikube | Pods, Deployments, ReplicaSets, StatefulSets, RBAC Security, Health Probes (Startup/Liveness/Readiness), Ingress NGINX, ClusterIP, NodePort, LoadBalancer, HPA Autoscaling, Node Affinity, Taints & Tolerations |
+| **🔄 CI/CD & GitOps Automation** | Jenkins, GitHub Actions, GitLab CI, Argo CD, SonarQube, Maven | Multibranch pipeline as code, automated testing, SonarQube code quality gates, Docker containerization, declarative GitOps sync, zero-downtime rolling updates & automated rollbacks |
+| **🏗️ IaC & Configuration** | Terraform, HCL, Ansible, S3 Backend, DynamoDB Locking | Modular multi-tier infrastructure provisioning, reusable modules, state locking, Ansible playbooks & roles, automated configuration management |
+| **☁️ AWS Cloud Architecture** | VPC, EC2, ALB/NLB, ASG, Multi-AZ RDS, S3, EFS, Route 53, CloudFront, IAM | Multi-AZ resilient VPC design, public/private subnets, NAT Gateway routing, SSL/TLS offloading via ACM, least-privilege IAM roles & policies, edge CDN acceleration |
+| **📊 Observability & Monitoring** | Prometheus, Grafana, AWS CloudWatch, CloudTrail | Real-time metric scraping, custom Grafana operational dashboards, PromQL alerts, CloudWatch alarms & log stream filters, CloudTrail API audit security |
+| **🐧 Linux Administration** | Ubuntu, RHEL, Amazon Linux, Bash Scripting, systemd | Shell automation, cron job scheduling, service orchestration (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), networking (`iptables`, `curl`), SSH bastion jump-hosts |
 
 ---
 
@@ -293,22 +345,10 @@ flowchart LR
 
 ---
 
-## 🔬 Hands-On Cloud & Systems Competencies
-
-| Competency | Practical Implementations & Hands-On Experience |
-|---|---|
-| **☸️ Kubernetes (EKS)** | Multi-tenant RBAC, OIDC integration, Liveness/Readiness/Startup probes, ClusterIP/NodePort/Ingress routing, NodeAffinity, Taints/Tolerations, Pod Disruption Budgets |
-| **🐙 GitOps & CI/CD** | Automated Jenkins CI multibranch pipelines, Argo CD declarative sync, Docker multi-stage image optimization, GitHub Actions CI workflows |
-| **☁️ AWS Cloud Architecture** | Multi-AZ VPC, Public/Private Subnets, NAT & Internet Gateways, Route 53, CloudFront CDN, ACM SSL/TLS, Multi-AZ RDS MySQL, S3 & EFS |
-| **🏗️ Terraform IaC** | Modular architecture, reusable variable declarations, remote backend state locking, automated syntax validation & plan generation |
-| **🐧 Linux Administration** | Shell automation, POSIX permissions, service management (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), SSH key hardening |
-
----
-
-## 🏆 Certifications & Goals
+## 🏆 Certifications & Professional Goals
 
 - 🏅 **Active**: **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** *(Issued: Oct 2025)*
-- 🎯 **Targeting**:
+- 🎯 **Target Goals**:
   - **AWS Certified Solutions Architect – Associate (SAA-C03)**
   - **Certified Kubernetes Administrator (CKA)**
 
@@ -333,6 +373,6 @@ flowchart LR
   </p>
 
   <p>
-    <i>⚡ Passionate about architecting scalable, secure cloud-native platforms and intelligent systems.</i>
+    <i>⚡ Passionate about architecting scalable, secure cloud-native platforms, automated CI/CD pipelines, and intelligent systems.</i>
   </p>
 </div>
