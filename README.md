@@ -1,219 +1,338 @@
 <div align="center">
-  <h1>Hi there, I'm Someswararao (Somesh) Tarra 👋</h1>
-  <h3>Cloud & DevOps Engineer | Kubernetes & GitOps Enthusiast | Data Science & ML</h3>
-  
-  <p>
-    <a href="https://github.com/someshtarra">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=06B6D4&center=true&vCenter=true&width=520&lines=Cloud+Infrastructure+%26+AWS+Architecture;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+CI%2FCD+Automation;Linux+Administration+%26+Bash+Scripting;Data+Science+%26+Machine+Learning" alt="Typing SVG" />
-    </a>
-  </p>
-  
-  <p>
-    <a href="https://github.com/someshtarra">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://linkedin.com/in/someshtarra" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://somesh-portfolio-jet.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:someshtarra@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+
+# ⚡ Someswararao (Somesh) Tarra ⚡
+### 🚀 Cloud & DevOps Engineer | Kubernetes & GitOps Architect | Data Scientist
+
+<p align="center">
+  <a href="https://github.com/someshtarra">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=550&lines=Cloud+Infrastructure+%26+AWS+Architecture;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+CI%2FCD+Automation;Linux+Administration+%26+Bash+Scripting;Data+Science+%26+Machine+Learning" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/someshtarra" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://somesh-portfolio-jet.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0052CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/someshtarra">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:someshtarra@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 Profile Overview
 
-Hi! I'm **Someswararao Tarra**, a Cloud & DevOps Engineer and Data Scientist based in Hyderabad, India. I hold an **M.Sc. in Data Science from VIT Vellore (CGPA 8.60)** and a **B.Sc. in Mathematics, Physics & Computer Science from Padmavathi Degree College (CGPA 8.50)**.
+```yaml
+Name: Someswararao (Somesh) Tarra
+Location: Hyderabad, India
+Role: Cloud & DevOps Engineer | Data Scientist
+Education: 
+  - M.Sc. Data Science @ VIT Vellore (CGPA: 8.60)
+  - B.Sc. Mathematics, Physics & Computer Science @ Padmavathi Degree College (CGPA: 8.50)
+Core Focus: AWS Cloud, Kubernetes (EKS), Argo CD (GitOps), Terraform (IaC), CI/CD, Linux Systems
+Target Roles: Cloud Engineer, DevOps Engineer, Platform / SRE Engineer, Kubernetes Administrator
+```
 
-I specialize in:
-- ☸️ **Container Orchestration & GitOps**: Architecting resilient **Kubernetes** clusters (EKS), implementing RBAC security, health probes (Startup/Liveness/Readiness), traffic flow routing, and declarative continuous delivery using **Argo CD** & **Helm**.
-- ☁️ **Cloud Infrastructure & IaC**: Building highly available, multi-tier architectures on **AWS** (VPC, EC2, ALB, ASG, RDS Multi-AZ, S3, CloudFront, Route 53, IAM) automated with modular **Terraform (IaC)**.
-- 🚀 **CI/CD & Automation**: Designing automated deployment pipelines using **Jenkins**, **GitHub Actions**, and **Bash** scripting for seamless continuous integration and deployment.
-- 🐧 **Linux Systems Administration**: Deep hands-on experience in Linux kernel administration, server process management (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), and network security hardening.
-- 🧠 **Data Science & ML Engineering**: Engineering end-to-end predictive models, time-series forecasting pipelines (ARIMA, LSTM, GRU), and computer vision models (CNN, EfficientDet). During my internship at **SentinelGuard AI**, I built ML models that improved predictive accuracy by 15% and processed 5M+ records using Python and SQL.
+---
 
-🎯 *Actively seeking opportunities in Cloud Engineering, DevOps, Platform Engineering, Kubernetes Administration, SRE, or Data Science roles.*
+### 🛠️ Architecture & DevOps Workflow
+
+```mermaid
+flowchart LR
+    Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub Repo)]
+    
+    subgraph CI [Continuous Integration]
+        Git -->|Trigger| Jenkins[⚙️ Jenkins / Actions]
+        Jenkins -->|Build & Test| Tests[🧪 Automated Tests]
+        Tests -->|Package| Docker[🐳 Docker Image]
+        Docker -->|Push| ECR[📦 Container Registry]
+    end
+    
+    subgraph GitOps [Continuous Delivery]
+        ECR -.-> Argo[🐙 Argo CD]
+        GitOpsRepo[(📁 GitOps Manifests)] --> Argo
+        Argo -->|Declarative Sync| EKS[☸️ Amazon EKS Cluster]
+    end
+    
+    subgraph AWS_Cloud [AWS Cloud Infrastructure]
+        EKS --> Pods[🚀 App Pods / Microservices]
+        ALB[⚖️ Application Load Balancer] --> Pods
+        Pods --> RDS[(🗄️ Multi-AZ RDS MySQL)]
+        VPC[🛡️ Multi-AZ VPC / Security Groups] -.-> EKS
+    end
+```
 
 ---
 
 ## ⚡ Technical Skills & Stack
 
+<div align="center">
+
 ### ☸️ Containerization, Kubernetes & GitOps
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS EKS](https://img.shields.io/badge/AWS_EKS-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat&logo=argo&logoColor=white)
-![GitOps](https://img.shields.io/badge/GitOps-444444?style=flat&logo=git&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
-![K8s RBAC](https://img.shields.io/badge/K8s_RBAC-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![K8s Ingress & Traffic](https://img.shields.io/badge/K8s_Ingress_%26_Traffic-326CE5?style=flat&logo=kubernetes&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS EKS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/GitOps-000000?style=for-the-badge&logo=git&logoColor=white" alt="GitOps" />
+</p>
 
 ### ☁️ AWS Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![AWS CLI](https://img.shields.io/badge/AWS_CLI-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![VPC](https://img.shields.io/badge/VPC_Networking-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2_Compute-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![Auto Scaling](https://img.shields.io/badge/Auto_Scaling_Groups-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![Elastic Load Balancing](https://img.shields.io/badge/Application_Load_Balancer-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![RDS](https://img.shields.io/badge/RDS_Multi--AZ-527FFF?style=flat&logo=amazon-rds&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat&logo=amazon-s3&logoColor=white)
-![Route 53](https://img.shields.io/badge/Route_53_DNS-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![CloudFront](https://img.shields.io/badge/CloudFront_CDN-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM_Security-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/CloudWatch_Monitoring-FF4F8B?style=flat&logo=amazon-cloudwatch&logoColor=white)
-![CloudTrail](https://img.shields.io/badge/CloudTrail_Audit-FF9900?style=flat&logo=amazon-aws&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS_VPC-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="VPC" />
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="EC2" />
+  <img src="https://img.shields.io/badge/Elastic_Load_Balancing-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="ALB" />
+  <img src="https://img.shields.io/badge/Auto_Scaling-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="ASG" />
+  <img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazon-rds&logoColor=white" alt="RDS" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white" alt="S3" />
+  <img src="https://img.shields.io/badge/Amazon_Route_53-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="Route 53" />
+  <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white" alt="CloudWatch" />
+  <img src="https://img.shields.io/badge/AWS_IAM-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="IAM" />
+</p>
 
 ### 🏗️ Infrastructure as Code & CI/CD
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![HCL](https://img.shields.io/badge/HCL-844FBA?style=flat&logo=terraform&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/HCL-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-### 🐧 Linux Administration & Systems Engineering
-![Linux](https://img.shields.io/badge/Linux_Administration-FCC624?style=flat&logo=linux&logoColor=black)
-![Bash Scripting](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Shell Automation](https://img.shields.io/badge/Shell_Automation-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![SSH/SCP](https://img.shields.io/badge/SSH_%2F_SCP-FCC624?style=flat&logo=linux&logoColor=black)
-![systemctl & journalctl](https://img.shields.io/badge/systemctl_%26_journalctl-FCC624?style=flat&logo=linux&logoColor=black)
-![ss & lsof](https://img.shields.io/badge/ss_%26_lsof-FCC624?style=flat&logo=linux&logoColor=black)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat&logo=pm2&logoColor=white)
+### 🐧 Linux Administration & Systems
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/GNU_Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/SSH_%2F_SCP-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="SSH" />
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
+</p>
 
-### 💻 Programming Languages & Databases
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java_%2F_Spring_Boot-ED8B00?style=flat&logo=java&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL_(MySQL_%2F_Postgres)-4479A1?style=flat&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+### 💻 Programming & Databases
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+</p>
 
 ### 🧠 Data Science & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects Showcase
 
 ### ☸️ Kubernetes, EKS & GitOps Infrastructure
 
-#### 1. [Kubernetes RBAC & AWS EKS Access Management](https://github.com/someshtarra/kubernetes-rbac-eks-access-management)
-- **Problem:** Managing multi-tenant cluster access without granular role restrictions introduces severe security and compliance vulnerabilities.
-- **Solution:** Engineered a robust enterprise Role-Based Access Control (RBAC) architecture on Amazon EKS using IAM OIDC mapping, custom `Roles`, `RoleBindings`, `ClusterRoles`, and isolated `ServiceAccounts` enforcing least-privilege access.
-- **Tech Stack:** Kubernetes, AWS EKS, IAM, RBAC, Shell, YAML
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/kubernetes-rbac-eks-access-management)
-
-#### 2. [End-to-End DevOps CI/CD & GitOps Automation (Jenkins + Argo CD + AWS EKS)](https://github.com/someshtarra/End-to-End_DevOps_CI-CD---GitOps-Automation-using-Jenkins-Argo-CD-and-AWS-EKS)
-- **Problem:** Manual deployments lead to configuration drift, deployment downtime, and slow release cycles.
-- **Solution:** Built a production-grade automated pipeline orchestrating source code validation, Jenkins multi-stage build & automated testing, Docker containerization, and declarative continuous delivery using Argo CD onto an AWS EKS cluster.
-- **Tech Stack:** Argo CD, Jenkins, AWS EKS, Docker, GitOps, Kubernetes, GitHub Actions
-- **Repositories:** [🔗 Main CI/CD Repository](https://github.com/someshtarra/End-to-End_DevOps_CI-CD---GitOps-Automation-using-Jenkins-Argo-CD-and-AWS-EKS) | [🔗 GitOps Manifests Repository](https://github.com/someshtarra/GITOPS)
-
-#### 3. [Kubernetes Probes Architecture & Resilient Lifecycle Guide](https://github.com/someshtarra/kubernetes-probes-architecture-guide)
-- **Problem:** Microservices experiencing slow cold starts or transient downstream dependency failures can cause cascading restart loops and service outages.
-- **Solution:** Authored an architectural reference guide and production manifests defining Startup, Liveness, and Readiness probes, container lifecycle hooks, and self-healing strategies for zero-downtime rolling updates.
-- **Tech Stack:** Kubernetes, Container Lifecycle, Microservices, Health Probes, YAML
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/kubernetes-probes-architecture-guide)
-
-#### 4. [Kubernetes Services Traffic Flow & Ingress Architecture](https://github.com/someshtarra/Kubernetes-Services-Traffic-Flow-ArchitectureKubernetes-Services-Traffic-Flow-Architecture)
-- **Problem:** Understanding and debugging east-west and north-south Kubernetes network traffic routing in complex cluster topologies.
-- **Solution:** Designed architectural blueprints and configuration patterns mapping end-to-end packet flow through Ingress Controllers, NodePort, ClusterIP, LoadBalancers, Kube-Proxy, and iptables.
-- **Tech Stack:** Kubernetes Networking, Ingress, ClusterIP, NodePort, LoadBalancer, iptables
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/Kubernetes-Services-Traffic-Flow-ArchitectureKubernetes-Services-Traffic-Flow-Architecture)
-
-#### 5. [Advanced Kubernetes Pod Scheduling & Topology Management](https://github.com/someshtarra/Kubernetes_Scheduling)
-- **Problem:** Heterogeneous compute workloads require deterministic pod placement to optimize resource allocation, high availability, and workload isolation.
-- **Solution:** Implemented advanced scheduling configurations utilizing Node Selectors, Node Affinity/Anti-Affinity, Taints & Tolerations, and Pod Topology Spread Constraints.
-- **Tech Stack:** Kubernetes, NodeAffinity, Taints & Tolerations, PodTopologySpread, YAML
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/Kubernetes_Scheduling)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>☸️ <a href="https://github.com/someshtarra/kubernetes-rbac-eks-access-management">Kubernetes RBAC & EKS Access Control</a></h3>
+      <p><b>Fine-Grained Role-Based Access Control Architecture on AWS EKS</b></p>
+      <ul>
+        <li>Configured IAM OIDC provider integration for secure AWS-to-K8s identity federation.</li>
+        <li>Implemented custom <code>Roles</code>, <code>ClusterRoles</code>, <code>RoleBindings</code>, and isolated <code>ServiceAccounts</code>.</li>
+        <li>Enforced strict least-privilege security perimeters for multi-tenant microservices.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/IAM_RBAC-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/kubernetes-rbac-eks-access-management"><b>🔗 Explore Repository →</b></a>
+    </td>
+    <td width="50%">
+      <h3>🐙 <a href="https://github.com/someshtarra/End-to-End_DevOps_CI-CD---GitOps-Automation-using-Jenkins-Argo-CD-and-AWS-EKS">End-to-End CI/CD & GitOps on AWS EKS</a></h3>
+      <p><b>Zero-Downtime Automated Continuous Delivery Pipeline</b></p>
+      <ul>
+        <li>Automated build, test, and container packaging using multi-stage Jenkins pipelines.</li>
+        <li>Implemented declarative GitOps synchronization with Argo CD onto AWS EKS.</li>
+        <li>Eliminated configuration drift with automated rollback and continuous state auditing.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
+        <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/End-to-End_DevOps_CI-CD---GitOps-Automation-using-Jenkins-Argo-CD-and-AWS-EKS"><b>🔗 Explore Pipeline →</b></a> | <a href="https://github.com/someshtarra/GITOPS"><b>GitOps Manifests →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🩺 <a href="https://github.com/someshtarra/kubernetes-probes-architecture-guide">Kubernetes Probes & Resilient Lifecycle</a></h3>
+      <p><b>Deep Architecture Blueprint for High-Availability Pods</b></p>
+      <ul>
+        <li>Designed production patterns for Startup, Liveness, and Readiness probes.</li>
+        <li>Engineered zero-downtime rolling update strategies preventing 5xx cold-start errors.</li>
+        <li>Eliminated cascading pod restart loops during backend transient degradation.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/Reliability-SRE-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/kubernetes-probes-architecture-guide"><b>🔗 Explore Guide →</b></a>
+    </td>
+    <td width="50%">
+      <h3>🌐 <a href="https://github.com/someshtarra/Kubernetes-Services-Traffic-Flow-ArchitectureKubernetes-Services-Traffic-Flow-Architecture">Kubernetes Traffic Flow & Ingress Routing</a></h3>
+      <p><b>North-South & East-West Cluster Networking Architecture</b></p>
+      <ul>
+        <li>Deep-dive blueprints detailing ClusterIP, NodePort, LoadBalancer & Ingress routing.</li>
+        <li>Packet-flow analysis across Kube-Proxy, iptables rules, and core DNS services.</li>
+        <li>Architected multi-service internal routing and external traffic ingress perimeters.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Networking-K8s-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ingress-ALB-FF9900?style=flat-square" />
+        <img src="https://img.shields.io/badge/iptables-Security-orange?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/Kubernetes-Services-Traffic-Flow-ArchitectureKubernetes-Services-Traffic-Flow-Architecture"><b>🔗 Explore Networking →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### ☁️ Cloud Infrastructure & Infrastructure as Code (IaC)
 
-#### 6. [Production-Grade AWS 3-Tier Web Architecture (Terraform IaC)](./aws-terraform-3tier-architecture)
-- **Problem:** Manual cloud provisioning is error-prone, slow, and lacks infrastructure repeatability.
-- **Solution:** Developed a modular, production-ready Infrastructure as Code (IaC) repository in Terraform automating Multi-AZ VPC networking, ALB, Auto Scaling Groups, Security Groups, and Multi-AZ RDS MySQL with GitHub Actions CI/CD validation.
-- **Tech Stack:** AWS, Terraform, HCL, VPC, EC2, ALB, Auto Scaling, RDS MySQL, GitHub Actions
-- **Module & Repositories:** [🔗 View Local Module](./aws-terraform-3tier-architecture) | [🔗 Terraform AWS Repository](https://github.com/someshtarra/AWS_CLOUD_3-Tier_Architecture)
-
-#### 7. [Highly Available, Secure & Auto-Scaling AWS Web Architecture](https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS)
-- **Problem:** Enterprise applications require high uptime, automated recovery from AZ outages, and isolated private database tiers.
-- **Solution:** Architected a highly available AWS infrastructure featuring custom VPC with public and private subnets across multiple AZs, NAT Gateways, Application Load Balancers, Route 53 DNS routing, and ACM SSL encryption.
-- **Tech Stack:** AWS, VPC, EC2, ALB, Auto Scaling, NAT Gateway, Security Groups, RDS MySQL, Route 53, CloudFront
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS)
-
-#### 8. [Enterprise AWS VPC Architecture via AWS CLI & Shell Automation](https://github.com/someshtarra/AWS_VPC_Architecture_using_AWS_CLI)
-- **Problem:** Need for rapid, scriptable network perimeter creation without manual console clicks.
-- **Solution:** Created an automated Bash script and AWS CLI automation suite that provisions VPCs, subnet tiers, Internet Gateways, NAT Gateways, Route Tables, and Security Groups programmatically.
-- **Tech Stack:** AWS CLI, Bash Scripting, Linux, AWS Networking
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/AWS_VPC_Architecture_using_AWS_CLI)
-
----
-
-### 🧠 Data Science, AI & Machine Learning
-
-#### 9. [Crop Disease & Pest Detection using EfficientDet & Deep CNN](https://github.com/someshtarra/Disease-Pest-Detection-in-Coffee-Leaves-using-Efficient-DET-Algorithm-CNN)
-- **Problem:** Manual crop disease diagnosis is labor-intensive and delayed, resulting in significant yield loss.
-- **Solution:** Designed and trained a computer vision model using the EfficientDet algorithm and deep CNNs, achieving 96.71% diagnostic accuracy for plant disease classification.
-- **Tech Stack:** Python, TensorFlow, Keras, EfficientDet, OpenCV, NumPy, Matplotlib
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/Disease-Pest-Detection-in-Coffee-Leaves-using-Efficient-DET-Algorithm-CNN)
-
-#### 10. [National GDP Prediction Engine (ARIMA + GRU Hybrid Model)](https://github.com/someshtarra/NATIONAL-GDP-PREDICTION-USING-TIME-SERIES-ANALYSIS-AND-DEEP-LEARNING-MODELS)
-- **Problem:** Macroeconomic indicators exhibit non-linear fluctuations that traditional linear econometric models struggle to forecast.
-- **Solution:** Developed an end-to-end forecasting pipeline combining ARIMA with Gated Recurrent Units (GRU), wavelet transformations, and outlier smoothing, achieving a 37% error reduction (RMSE 122, R² 0.9998).
-- **Tech Stack:** Python, TensorFlow, Keras, ARIMA, GRU, Time Series Analysis, Pandas, Statsmodels
-- **Repositories:** [🔗 View Repository](https://github.com/someshtarra/NATIONAL-GDP-PREDICTION-USING-TIME-SERIES-ANALYSIS-AND-DEEP-LEARNING-MODELS) | [🔗 Pipeline Repo](https://github.com/someshtarra/Data-science-gdp-forecasting-pipeline)
-
-#### 11. [Cryptocurrency Price Volatility Forecasting](https://github.com/someshtarra/CRYPTOCURRENCY_PRICE-PREDICTION-USING-TIME-SERIES-ANALYSIS)
-- **Problem:** High cryptocurrency market volatility makes standard financial forecasting unreliable.
-- **Solution:** Engineered and evaluated benchmark ARIMA and Long Short-Term Memory (LSTM) recurrent neural network models, boosting predictive reliability by 18%.
-- **Tech Stack:** Python, Pandas, ARIMA, LSTM, Scikit-learn, Matplotlib
-- **Repository:** [🔗 View Repository](https://github.com/someshtarra/CRYPTOCURRENCY_PRICE-PREDICTION-USING-TIME-SERIES-ANALYSIS)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>☁️ <a href="./aws-terraform-3tier-architecture">Production AWS 3-Tier Architecture (Terraform)</a></h3>
+      <p><b>Enterprise Modular Infrastructure as Code (IaC)</b></p>
+      <ul>
+        <li>Automated Multi-AZ VPC, Public/Private Subnets, and Isolated DB Tiers.</li>
+        <li>Provisioned Auto Scaling Groups (ASG) behind Application Load Balancers.</li>
+        <li>Configured Multi-AZ Amazon RDS MySQL with GitHub Actions CI validation.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_VPC-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/RDS_MySQL-527FFF?style=flat-square&logo=amazon-rds&logoColor=white" />
+      </p>
+      <a href="./aws-terraform-3tier-architecture"><b>🔗 View Local IaC Module →</b></a> | <a href="https://github.com/someshtarra/AWS_CLOUD_3-Tier_Architecture"><b>Repo →</b></a>
+    </td>
+    <td width="50%">
+      <h3>🛡️ <a href="https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS">High-Availability AWS Auto-Scaling Architecture</a></h3>
+      <p><b>Fault-Tolerant, Multi-AZ Enterprise Web Hosting</b></p>
+      <ul>
+        <li>Designed isolated compute subnets routing outbound traffic via NAT Gateways.</li>
+        <li>Configured Route 53 DNS failover, ACM SSL/TLS certificates, and CloudFront CDN.</li>
+        <li>Implemented CloudWatch alarms and automated dynamic capacity scaling policies.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/Route_53-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS"><b>🔗 Explore Architecture →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🔬 Hands-On Cloud, DevOps & Linux Labs
+### 🧠 Data Science & Machine Learning
 
-| Domain | Key Focus Areas & Hands-On Implementations |
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🍃 <a href="https://github.com/someshtarra/Disease-Pest-Detection-in-Coffee-Leaves-using-Efficient-DET-Algorithm-CNN">Plant Disease Detection with EfficientDet & CNN</a></h3>
+      <p><b>Computer Vision Diagnostic Pipeline for Agricultural Health</b></p>
+      <ul>
+        <li>Achieved <b>96.71% accuracy</b> in detecting and classifying leaf disease patterns.</li>
+        <li>Integrated EfficientDet deep architecture with custom convolutional layers.</li>
+        <li>Applied real-time image augmentation and OpenCV preprocessing pipelines.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/Disease-Pest-Detection-in-Coffee-Leaves-using-Efficient-DET-Algorithm-CNN"><b>🔗 Explore Model →</b></a>
+    </td>
+    <td width="50%">
+      <h3>📈 <a href="https://github.com/someshtarra/NATIONAL-GDP-PREDICTION-USING-TIME-SERIES-ANALYSIS-AND-DEEP-LEARNING-MODELS">National GDP Prediction Engine (ARIMA + GRU)</a></h3>
+      <p><b>Hybrid Econometric & Recurrent Deep Learning Forecasting</b></p>
+      <ul>
+        <li>Engineered hybrid ARIMA-GRU architecture yielding <b>37% error reduction</b> (R² 0.9998).</li>
+        <li>Implemented wavelet decomposition, outlier smoothing, and stationarity transformations.</li>
+        <li>Built automated validation pipelines processing macroeconomic indicators.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/GRU-Deep_Learning-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/ARIMA-Time_Series-3776AB?style=flat-square" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/NATIONAL-GDP-PREDICTION-USING-TIME-SERIES-ANALYSIS-AND-DEEP-LEARNING-MODELS"><b>🔗 Explore Forecasting →</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔬 Hands-On Cloud & Systems Competencies
+
+| Competency | Practical Implementations & Hands-On Experience |
 |---|---|
-| **Kubernetes & EKS** | Multi-tenant RBAC, OIDC authentication, Startup/Liveness/Readiness probes, Ingress routing, Node Affinity & Taints/Tolerations, Pod Disruption Budgets |
-| **GitOps & CI/CD** | Jenkins multibranch pipelines, Argo CD declarative sync, Docker multi-stage image builds, automated GitHub Actions CI |
-| **AWS Cloud Architecture** | Multi-AZ VPC design, Public/Private Subnets, NAT & Internet Gateways, Route 53, CloudFront CDN, ACM SSL/TLS, Multi-AZ RDS MySQL, S3 & EFS |
-| **Infrastructure as Code** | Terraform modular architectures, variables, tfvars, remote backend state, automated syntax validation & CI plan checks |
-| **Linux Administration** | Shell automation, POSIX permissions, service management (`systemctl`, `journalctl`, `PM2`), socket debugging (`ss`, `lsof`), SSH key management |
+| **☸️ Kubernetes (EKS)** | Multi-tenant RBAC, OIDC integration, Liveness/Readiness/Startup probes, ClusterIP/NodePort/Ingress routing, NodeAffinity, Taints/Tolerations, Pod Disruption Budgets |
+| **🐙 GitOps & CI/CD** | Automated Jenkins CI multibranch pipelines, Argo CD declarative sync, Docker multi-stage image optimization, GitHub Actions CI workflows |
+| **☁️ AWS Cloud Architecture** | Multi-AZ VPC, Public/Private Subnets, NAT & Internet Gateways, Route 53, CloudFront CDN, ACM SSL/TLS, Multi-AZ RDS MySQL, S3 & EFS |
+| **🏗️ Terraform IaC** | Modular architecture, reusable variable declarations, remote backend state locking, automated syntax validation & plan generation |
+| **🐧 Linux Administration** | Shell automation, POSIX permissions, service management (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), SSH key hardening |
 
 ---
 
-## 🏆 Certifications & Professional Goals
+## 🏆 Certifications & Goals
 
-- 🏅 **Active**: Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Issued: Oct 2025)
-- 🎯 **Target Goals**:
-  - AWS Certified Solutions Architect – Associate (SAA-C03)
-  - Certified Kubernetes Administrator (CKA)
+- 🏅 **Active**: **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** *(Issued: Oct 2025)*
+- 🎯 **Targeting**:
+  - **AWS Certified Solutions Architect – Associate (SAA-C03)**
+  - **Certified Kubernetes Administrator (CKA)**
 
 ---
 
-## 📈 GitHub Analytics & Activity
+## 📊 Live GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=someshtarra&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=someshtarra&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=c9d1d9" alt="Top Languages" width="48%" />
-</div>
+  <table border="0">
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=someshtarra&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&bg_color=0d1117" alt="Somesh's GitHub Stats" width="410" />
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=someshtarra&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0d1117" alt="Top Languages" width="370" />
+      </td>
+    </tr>
+  </table>
+  
+  <p align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=someshtarra&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=38bdf8&fire=38bdf8&currStreakNum=38bdf8&sideNums=94a3b8&sideLabels=94a3b8&dates=64748b&background=0d1117" alt="GitHub Streak" width="580" />
+  </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=someshtarra&theme=transparent&hide_border=true&stroke=2563EB&ring=2563EB&fire=2563EB&currStreakNum=2563EB&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" width="60%" />
-</p>
-
-<div align="center">
-  <i>⚡ Building reliable, auto-scaling cloud infrastructure and intelligent data-driven systems.</i>
+  <p>
+    <i>⚡ Passionate about architecting scalable, secure cloud-native platforms and intelligent systems.</i>
+  </p>
 </div>
