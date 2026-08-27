@@ -55,42 +55,6 @@
 
 ---
 
-## 🛠️ End-to-End DevOps & Cloud-Native Architecture
-
-```mermaid
-graph TD
-    Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub / GitLab)]
-    
-    subgraph CI [1. Continuous Integration & Quality]
-        Git -->|Webhook Trigger| Jenkins[⚙️ Jenkins CI / GitHub Actions]
-        Jenkins -->|Code Analysis| Sonar[🔍 SonarQube Quality Gates]
-        Sonar -->|Build & Test| Build[📦 Maven / Automated Tests]
-        Build -->|Containerize| Docker[🐳 Docker Multi-Stage Build]
-        Docker -->|Push Image| Registry[📦 Amazon ECR / Registry]
-    end
-    
-    subgraph CD [2. GitOps Continuous Delivery]
-        Registry -.-> Argo[🐙 Argo CD Engine]
-        GitOpsRepo[(📁 GitOps Manifests / Helm)] --> Argo
-        Argo -->|Declarative Sync / Automated Rollout| EKS[☸️ Amazon EKS Cluster]
-    end
-    
-    subgraph AWS [3. AWS Cloud Infrastructure]
-        EKS --> Pods[🚀 App Pods / Microservices]
-        ALB[⚖️ Application Load Balancer] --> Pods
-        Pods --> RDS[(🗄️ Multi-AZ RDS Database)]
-        VPC[🛡️ Multi-AZ VPC / Security Groups / IAM] -.-> EKS
-    end
-    
-    subgraph Monitoring [4. Observability & SRE]
-        Pods -.-> Prom[📊 Prometheus Metrics]
-        Prom --> Graf[📈 Grafana Dashboards]
-        EKS -.-> CW[🔔 CloudWatch Logs & Alarms]
-    end
-```
-
----
-
 ## 🧰 DevOps Toolchain
 
 ### ☁️ Cloud & Infrastructure Platforms
