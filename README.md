@@ -54,7 +54,7 @@ Target Roles: Cloud Engineer, DevOps Engineer, Platform / SRE Engineer, Kubernet
 flowchart LR
     Dev([👨‍💻 Developer]) -->|Push Code| Git[(GitHub / GitLab)]
     
-    subgraph CI [Continuous Integration & Code Quality]
+    subgraph CI [Continuous Integration & Quality]
         Git -->|Webhook Trigger| Jenkins[⚙️ Jenkins / Actions]
         Jenkins -->|Code Analysis| Sonar[🔍 SonarQube]
         Sonar -->|Build & Test| Maven[📦 Build Artifact]
@@ -196,12 +196,12 @@ flowchart LR
 
 ## 🚀 Featured Projects Showcase
 
-### ☸️ Kubernetes, EKS & GitOps Infrastructure
+### ☸️ 1. Kubernetes, EKS & GitOps Infrastructure
 
 <table>
   <tr>
     <td width="50%">
-      <h3>☸️ <a href="https://github.com/someshtarra/kubernetes-rbac-eks-access-management">Kubernetes RBAC & EKS Access Control</a></h3>
+      <h3>☸️ <a href="https://github.com/someshtarra/kubernetes-rbac-eks-access-management">Kubernetes RBAC & EKS Access Management</a></h3>
       <p><b>Fine-Grained Role-Based Access Control Architecture on AWS EKS</b></p>
       <ul>
         <li>Configured IAM OIDC provider integration for secure AWS-to-K8s identity federation.</li>
@@ -233,7 +233,7 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%">
-      <h3>🩺 <a href="https://github.com/someshtarra/kubernetes-probes-architecture-guide">Kubernetes Probes & Resilient Lifecycle</a></h3>
+      <h3>🩺 <a href="https://github.com/someshtarra/kubernetes-probes-architecture-guide">Kubernetes Probes & Resilient Lifecycle Guide</a></h3>
       <p><b>Deep Architecture Blueprint for High-Availability Pods</b></p>
       <ul>
         <li>Designed production patterns for Startup, Liveness, and Readiness probes.</li>
@@ -263,17 +263,49 @@ flowchart LR
       <a href="https://github.com/someshtarra/Kubernetes-Services-Traffic-Flow-ArchitectureKubernetes-Services-Traffic-Flow-Architecture"><b>🔗 Explore Networking →</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h3>⚖️ <a href="https://github.com/someshtarra/Kubernetes_Scheduling">Advanced Kubernetes Pod Scheduling & Topology</a></h3>
+      <p><b>Deterministic Workload Placement & High-Availability Scheduling</b></p>
+      <ul>
+        <li>Implemented Node Affinity/Anti-Affinity, Taints & Tolerations, and Node Selectors.</li>
+        <li>Configured Pod Topology Spread Constraints for multi-zone distribution.</li>
+        <li>Optimized resource utilization and multi-tenant compute isolation.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/NodeAffinity-Scheduling-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Taints-Isolation-yellow?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/Kubernetes_Scheduling"><b>🔗 Explore Scheduling →</b></a>
+    </td>
+    <td width="50%">
+      <h3>🚀 <a href="https://github.com/someshtarra/KUBERNETES-MINI-PROJECT-USING-POD-AND-DEPLOYMENT">Kubernetes Microservices & Deployment Lifecycle</a></h3>
+      <p><b>Containerized Multi-Tier Pod & Deployment Architecture</b></p>
+      <ul>
+        <li>Configured multi-replica Deployments, Services, ConfigMaps, and Secrets.</li>
+        <li>Demonstrated rolling deployments, canary rollouts, and automatic self-healing.</li>
+        <li>Standardized Kubernetes manifests for cloud-native microservice hosting.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Deployments-K8s-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pods-Containers-2496ED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Manifests-YAML-CB171E?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/KUBERNETES-MINI-PROJECT-USING-POD-AND-DEPLOYMENT"><b>🔗 Explore Microservices →</b></a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-### ☁️ Cloud Infrastructure & Infrastructure as Code (IaC)
+### ☁️ 2. AWS Cloud Infrastructure & Terraform (IaC)
 
 <table>
   <tr>
     <td width="50%">
-      <h3>☁️ <a href="./aws-terraform-3tier-architecture">Production AWS 3-Tier Architecture (Terraform)</a></h3>
-      <p><b>Enterprise Modular Infrastructure as Code (IaC)</b></p>
+      <h3>☁️ <a href="./aws-terraform-3tier-architecture">Production AWS 3-Tier Architecture (Terraform IaC)</a></h3>
+      <p><b>Enterprise Modular Infrastructure as Code</b></p>
       <ul>
         <li>Automated Multi-AZ VPC, Public/Private Subnets, and Isolated DB Tiers.</li>
         <li>Provisioned Auto Scaling Groups (ASG) behind Application Load Balancers.</li>
@@ -284,10 +316,27 @@ flowchart LR
         <img src="https://img.shields.io/badge/AWS_VPC-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
         <img src="https://img.shields.io/badge/RDS_MySQL-527FFF?style=flat-square&logo=amazon-rds&logoColor=white" />
       </p>
-      <a href="./aws-terraform-3tier-architecture"><b>🔗 View Local IaC Module →</b></a> | <a href="https://github.com/someshtarra/AWS_CLOUD_3-Tier_Architecture"><b>Repo →</b></a>
+      <a href="./aws-terraform-3tier-architecture"><b>🔗 View Local Module →</b></a> | <a href="https://github.com/someshtarra/AWS_CLOUD_3-Tier_Architecture"><b>Repo →</b></a>
     </td>
     <td width="50%">
-      <h3>🛡️ <a href="https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS">High-Availability AWS Auto-Scaling Architecture</a></h3>
+      <h3>🤖 <a href="https://github.com/someshtarra/Terraform-DevOps-Platform-National-GDP-Prediction-Engine.">Terraform DevOps Platform for ML Inference</a></h3>
+      <p><b>Cloud Infrastructure Provisioning for Machine Learning Engines</b></p>
+      <ul>
+        <li>Automated compute and storage provisioning using modular Terraform HCL.</li>
+        <li>Configured secure VPC perimeters, EC2 inference nodes, and S3 data pipelines.</li>
+        <li>Implemented CI/CD automation for model deployment and infrastructure updates.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+        <img src="https://img.shields.io/badge/MLOps-Platform-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/Terraform-DevOps-Platform-National-GDP-Prediction-Engine."><b>🔗 Explore Platform →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🛡️ <a href="https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS">High-Availability AWS Auto-Scaling Web Stack</a></h3>
       <p><b>Fault-Tolerant, Multi-AZ Enterprise Web Hosting</b></p>
       <ul>
         <li>Designed isolated compute subnets routing outbound traffic via NAT Gateways.</li>
@@ -301,12 +350,98 @@ flowchart LR
       </p>
       <a href="https://github.com/someshtarra/Highly-Available-Secure-and-Auto--Scaling-Web-Application-Architecture-on-AWS"><b>🔗 Explore Architecture →</b></a>
     </td>
+    <td width="50%">
+      <h3>💻 <a href="https://github.com/someshtarra/AWS_VPC_Architecture_using_AWS_CLI">Enterprise AWS VPC via AWS CLI Automation</a></h3>
+      <p><b>Scriptable Network Perimeter & Subnet Provisioning</b></p>
+      <ul>
+        <li>Automated enterprise VPC topologies using AWS CLI and Bash scripting.</li>
+        <li>Programmatically created subnets, IGWs, NAT Gateways, Route Tables, and NACLs.</li>
+        <li>Eliminated manual console configuration errors through repeatable automation.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/AWS_CLI-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
+        <img src="https://img.shields.io/badge/VPC-Networking-blue?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/AWS_VPC_Architecture_using_AWS_CLI"><b>🔗 Explore Scripting →</b></a>
+    </td>
   </tr>
 </table>
 
 ---
 
-### 🧠 Data Science & Machine Learning
+### 🐳 3. Docker, Microservices & Linux Automation
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🐳 <a href="https://github.com/someshtarra/DOCKER">Production Docker Containerization & Compose Stacks</a></h3>
+      <p><b>Multi-Stage Dockerfiles & Microservice Orchestration</b></p>
+      <ul>
+        <li>Built optimized multi-stage Docker builds reducing image sizes by up to 60%.</li>
+        <li>Configured multi-container orchestration environments using Docker Compose.</li>
+        <li>Implemented container health checks, volume mounts, and isolated bridge networks.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Optimization-Containers-green?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/DOCKER"><b>🔗 Explore Docker Projects →</b></a>
+    </td>
+    <td width="50%">
+      <h3>☕ <a href="https://github.com/someshtarra/project-management">Enterprise Project Management Microservice</a></h3>
+      <p><b>Production Spring Boot 3 & Java 21 RESTful Application</b></p>
+      <ul>
+        <li>Built robust RESTful microservice with validation, JPA/Hibernate persistence.</li>
+        <li>Configured database connection pooling and structured layered architecture.</li>
+        <li>Packaged with Maven and containerized for automated CI/CD deployment.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/project-management"><b>🔗 Explore Microservice →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🐧 <a href="https://github.com/someshtarra/someshtarra-LINUX_SHELL_SCRIPT">Linux Shell Automation & Server Maintenance Engine</a></h3>
+      <p><b>Automated System Health Checks, Log Rotation & User Auditing</b></p>
+      <ul>
+        <li>Developed modular Bash scripts for automated backups, log rotation, and disk alerts.</li>
+        <li>Automated user onboarding, permission enforcement, and SSH key distribution.</li>
+        <li>Implemented cron scheduling and socket diagnostics with <code>ss</code> and <code>lsof</code>.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+        <img src="https://img.shields.io/badge/Cron-Automation-blue?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/someshtarra-LINUX_SHELL_SCRIPT"><b>🔗 Explore Shell Scripts →</b></a>
+    </td>
+    <td width="50%">
+      <h3>🌐 <a href="https://github.com/someshtarra/somesh_portfolio">Modern Interactive Developer Portfolio Platform</a></h3>
+      <p><b>Responsive Full-Stack Portfolio Deployed on Vercel</b></p>
+      <ul>
+        <li>Designed high-performance, accessible developer portfolio using TypeScript & React.</li>
+        <li>Integrated automated GitHub activity feeds, dynamic project showcases, and dark mode.</li>
+        <li>Configured automated CI/CD deployment pipelines on Vercel edge network.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/somesh_portfolio"><b>🔗 View Repo →</b></a> | <a href="https://somesh-portfolio-jet.vercel.app"><b>Live Site →</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧠 4. Data Science, Deep Learning & Time Series
 
 <table>
   <tr>
@@ -339,6 +474,38 @@ flowchart LR
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
       </p>
       <a href="https://github.com/someshtarra/NATIONAL-GDP-PREDICTION-USING-TIME-SERIES-ANALYSIS-AND-DEEP-LEARNING-MODELS"><b>🔗 Explore Forecasting →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📊 <a href="https://github.com/someshtarra/CRYPTOCURRENCY_PRICE-PREDICTION-USING-TIME-SERIES-ANALYSIS">Cryptocurrency Price Volatility Forecasting</a></h3>
+      <p><b>Comparative Machine Learning & Deep Learning Financial Models</b></p>
+      <ul>
+        <li>Built comparative ARIMA and Long Short-Term Memory (LSTM) forecasting models.</li>
+        <li>Analyzed volatile crypto asset trends, improving predictive reliability by 18%.</li>
+        <li>Implemented automated feature scaling, rolling averages, and residual diagnostics.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/LSTM-Deep_Learning-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+      <a href="https://github.com/someshtarra/CRYPTOCURRENCY_PRICE-PREDICTION-USING-TIME-SERIES-ANALYSIS"><b>🔗 Explore Analysis →</b></a>
+    </td>
+    <td width="50%">
+      <h3>☕ <a href="https://github.com/someshtarra/COFFEE_SHOP_DATA_ANALYSIS-MYSQL">Coffee Business Analytics & MySQL Query Suite</a></h3>
+      <p><b>Relational Database Modeling & Revenue Analytics</b></p>
+      <ul>
+        <li>Structured complex SQL queries, multi-table joins, subqueries, and window functions.</li>
+        <li>Analyzed multi-location sales trends, customer lifetime value, and inventory turnover.</li>
+        <li>Engineered automated performance reports and data aggregation pipelines.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQL-Data_Analytics-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Database-Relational-orange?style=flat-square" />
+      </p>
+      <a href="https://github.com/someshtarra/COFFEE_SHOP_DATA_ANALYSIS-MYSQL"><b>🔗 Explore SQL Project →</b></a>
     </td>
   </tr>
 </table>
