@@ -1,11 +1,11 @@
 <div align="center">
 
 # ⚡ Someswararao (Somesh) Tarra ⚡
-### 🚀 Cloud & DevOps Engineer | Kubernetes & GitOps Architect | SRE & Data Science
+### 🚀 Cloud & DevOps Engineer | AWS, Terraform, Kubernetes & GitOps | Linux & Network Operations
 
 <p align="center">
   <a href="https://github.com/someshtarra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=DevOps+Engineering+%26+CI%2FCD+Pipelines;Kubernetes+(EKS)+%7C+GitOps+(Argo+CD);Terraform+IaC+%7C+Ansible+Automation;AWS+Cloud+Architecture+%26+Security;Linux+Administration+%26+Bash+Scripting;Observability+(Prometheus+%2B+Grafana)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=640&lines=Cloud+%26+DevOps+Engineer+(2+Years+Experience);AWS+Infrastructure+%7C+Terraform+IaC+%7C+Jenkins+CI%2FCD;Docker+%7C+Kubernetes+%7C+Argo+CD+GitOps;Palo+Alto+NGFW+%7C+TCP%2FIP%2C+DNS%2C+DHCP+%26+VLANs;Linux+Administration+%7C+Python+%26+Bash+Automation;Monitoring%2C+Log+Analysis+%26+Jira+Incident+Support" alt="Typing SVG" />
   </a>
 </p>
 
@@ -32,26 +32,36 @@
 
 <table>
   <tr>
-    <td width="60%" valign="top">
-      <p>Hi! I'm <b>Someswararao (Somesh) Tarra</b>, based in <b>Hyderabad, India</b>.</p>
-      <p>I have hands-on experience in <b>Linux Administration, Bash Scripting, Git/GitHub, AWS Fundamentals, Python, SQL, Data Analytics, and Machine Learning</b>.</p>
-      <p>During my internship at <b>SentinelGuard AI</b>, I engineered ML & time-series models that improved predictive accuracy by 15% and processed 5M+ records using Python and SQL.</p>
-      <p>I'm passionate about <b>automation, cloud technologies, cybersecurity, and data-driven systems</b> — building infrastructure that hosts, processes, and secures data at scale.</p>
-      <p>🎯 <i>Seeking entry-level & associate opportunities in Linux Administration, DevOps, Cloud Engineering, SRE, or Data Science roles.</i></p>
+    <td width="58%" valign="top">
+      <p>Hi! I'm <b>Someswararao (Somesh) Tarra</b>, a <b>Cloud &amp; DevOps Engineer</b> based in <b>Hyderabad, Telangana, India</b>, with <b>2 years of experience</b> in AWS cloud infrastructure, Linux administration, and infrastructure operations.</p>
+      <p>Currently working at <b>Beacon Infosystems</b>, I handle Jira service requests and provision AWS servers using <b>Terraform</b> through <b>Jenkins</b> pipelines based on application team requirements.</p>
+      <p>I have hands-on experience in <b>Docker</b> container management, <b>Kubernetes</b> application deployments, <b>CI/CD</b> pipelines, and <b>Argo CD</b>-based GitOps workflows, as well as <b>Palo Alto NGFW</b> firewall policies, NAT rules, and network troubleshooting.</p>
+      <p>I also use <b>Python</b> and <b>Bash / Shell scripting</b> for routine infrastructure automation, monitoring, log analysis, and incident support.</p>
     </td>
-    <td width="40%" valign="top">
+    <td width="42%" valign="top">
       <h4>📌 Quick Overview</h4>
       <ul>
-        <li>📍 <b>Location:</b> Hyderabad, India</li>
-        <li>🎓 <b>M.Sc. Data Science:</b> VIT Vellore (CGPA: 8.60)</li>
-        <li>🎓 <b>B.Sc. MPCS:</b> Padmavathi Degree College (CGPA: 8.50)</li>
-        <li>💼 <b>Experience:</b> SentinelGuard AI (Data Science Intern)</li>
-        <li>🏅 <b>Certification:</b> Oracle Cloud AI Foundations Associate</li>
-        <li>🌱 <b>In Progress:</b> AWS Solutions Architect & CKA</li>
+        <li>📍 <b>Location:</b> Hyderabad, Telangana, India</li>
+        <li>💼 <b>Current Role:</b> DevOps Engineer @ Beacon Infosystems <i>(Jan 2025 – Present)</i></li>
+        <li>🎓 <b>M.Sc. Data Science:</b> VIT, Vellore <i>(2023 – 2025, CGPA: 8.60/10)</i></li>
+        <li>🎓 <b>B.Sc. MPCS:</b> Padmavathi Degree College, Narasannapeta <i>(2019 – 2022, CGPA: 8.50/10)</i></li>
+        <li>🛠️ <b>Training:</b> DevOps &amp; Cloud Computing @ MindCircuit, Hyderabad</li>
+        <li>📧 <b>Email:</b> <a href="mailto:someshtarra@gmail.com">someshtarra@gmail.com</a></li>
       </ul>
     </td>
   </tr>
 </table>
+
+---
+
+## 💼 Professional Experience
+
+### **DevOps Engineer** | Beacon Infosystems *(January 2025 – Present)*
+- **Infrastructure Provisioning (IaC & CI/CD):** Handled Jira infrastructure provisioning requests, reviewed server configuration requirements, and automated AWS server provisioning using **Terraform** through **Jenkins** pipelines; shared server details and managed ticket lifecycle to closure.
+- **AWS & Linux Operations:** Supported AWS cloud infrastructure operations, Linux server administration, infrastructure health monitoring, log analysis, and incident resolution.
+- **Networking & Firewall Security:** Worked with **Palo Alto Next-Generation Firewalls (NGFW)** to review security policies, NAT rules, and traffic logs; resolved connectivity issues across **TCP/IP, DNS, DHCP, VLANs**, routing, and firewall rules in coordination with network and security teams.
+- **Containers, Kubernetes & GitOps:** Supported application containerization and troubleshooting with **Docker**, containerized deployments on **Kubernetes**, and declarative GitOps delivery workflows using **Argo CD**.
+- **Automation & Cross-Team Collaboration:** Built **Python** and **Bash / Shell** scripts for routine operational automation and collaborated across development, networking, security, and infrastructure teams.
 
 ---
 
@@ -136,8 +146,9 @@
 | **📊 Observability & Monitoring** | Prometheus, Grafana, AWS CloudWatch, CloudTrail, Elasticsearch, Sentry | Real-time metric scraping, custom Grafana operational dashboards, PromQL alerting rules, CloudWatch alarms & log stream filters, CloudTrail API audit security, distributed tracing |
 | **📬 Messaging & Caching** | Apache Kafka, RabbitMQ, Redis, AWS SQS / SNS | Event-driven decoupled architectures, high-throughput message queuing, pub/sub messaging patterns, in-memory caching, session storage management |
 | **🗄️ Database Administration** | PostgreSQL, MySQL, Amazon RDS, DynamoDB, MongoDB, Cassandra | Database schema modeling, connection pooling, indexing, replication, automated backup snapshots, multi-AZ high availability failover |
-| **🔒 DevSecOps & Security Hardening** | IAM, OIDC, RBAC, Trivy, SonarQube, Kali Linux, SSL/TLS | Container vulnerability scanning, static application security testing (SAST), secrets management, TLS encryption in transit & at rest, network security perimeters |
-| **🐧 Linux Administration** | Ubuntu, RHEL, Amazon Linux, Debian, Bash Scripting, systemd | Shell automation, cron job scheduling, service orchestration (`systemctl`, `journalctl`, `PM2`), socket inspection (`ss`, `lsof`), networking (`iptables`, `curl`), SSH bastion jump-hosts |
+| **🔒 DevSecOps, Firewalls & Networking** | Palo Alto NGFW, TCP/IP, DNS, DHCP, VLANs, Routing, IAM, OIDC, RBAC, SSL/TLS | Firewall security policy & NAT rule review, traffic log analysis, network & application connectivity troubleshooting, least-privilege access control |
+| **🐧 Linux Administration & Scripting** | Linux, Ubuntu, RHEL, Amazon Linux, Python, Bash, Shell Scripting, systemd | Routine infrastructure automation, server configuration, service orchestration (`systemctl`, `journalctl`), socket inspection (`ss`, `lsof`), log analysis |
+| **🎫 Ticketing & Incident Management** | Jira, Service Request Handling, Incident Support, Log Analysis | End-to-end infrastructure request fulfillment, server provisioning coordination, root-cause log investigation, cross-team incident resolution |
 
 ---
 
@@ -459,12 +470,52 @@
 
 ---
 
-## 🏆 Certifications & Professional Goals
+### 🧩 5. Additional Resume DevOps Projects
 
-- 🏅 **Active**: **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** *(Issued: Oct 2025)*
-- 🎯 **Target Goals**:
-  - **AWS Certified Solutions Architect – Associate (SAA-C03)**
-  - **Certified Kubernetes Administrator (CKA)**
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🏫 Conventpulse – CIS School Management Application</h3>
+      <p><b>End-to-End CI/CD & Containerized Application Delivery</b></p>
+      <ul>
+        <li>Streamlined student attendance, grading, academic performance, and parent-teacher communication on a centralized platform.</li>
+        <li>Managed source code with <b>Git &amp; GitHub</b> and practiced automated builds and deployments via <b>Jenkins CI/CD</b> pipelines.</li>
+        <li>Containerized workloads with <b>Docker</b> on <b>AWS</b> and <b>Linux</b>, troubleshooting build failures and analyzing application logs.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3>🛒 Pingo – Online Grocery &amp; Instant Delivery Application</h3>
+      <p><b>Terraform IaC Provisioning &amp; Automated CI/CD Workflow</b></p>
+      <ul>
+        <li>Supported grocery browsing, cart management, order placement, and instant delivery workflows.</li>
+        <li>Provisioned repeatable <b>AWS</b> cloud infrastructure with <b>Terraform (IaC)</b> and automated builds using <b>Jenkins CI/CD</b>.</li>
+        <li>Worked with <b>Docker</b> containers and <b>Linux</b> server environments for connectivity, monitoring, and deployment troubleshooting.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎓 Education, Training & Certifications
+
+- 🎓 **Master of Science (M.Sc.) – Data Science** | Vellore Institute of Technology (VIT), Vellore *(2023 – 2025 | CGPA: 8.60/10)*
+- 🎓 **Bachelor of Science (B.Sc.) – Mathematics, Physics and Computer Science** | Padmavathi Degree College, Narasannapeta *(2019 – 2022 | CGPA: 8.50/10)*
+- 🛠️ **Training**: **DevOps & Cloud Computing Training** | MindCircuit, Hyderabad, India
+- 🏅 **Certification**: **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** *(Issued: Oct 2025)*
+- 🎯 **Target Goals**: **AWS Certified Solutions Architect – Associate (SAA-C03)** & **Certified Kubernetes Administrator (CKA)**
 
 ---
 
