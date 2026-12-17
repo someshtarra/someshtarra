@@ -67,70 +67,107 @@
 
 ## 🧰 DevOps Toolchain
 
-### ☁️ Cloud & Infrastructure Platforms
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,openstack" alt="Cloud & Infrastructure" />
-</a>
+### ☁️ Cloud Platform (AWS)
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws" alt="AWS" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/EC2_%26_VPC-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="EC2 & VPC" />
+  <img src="https://img.shields.io/badge/IAM_%26_S3-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="IAM & S3" />
+  <img src="https://img.shields.io/badge/ALB_%2F_ASG_%2F_RDS-527FFF?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="ALB / ASG / RDS" />
+</p>
 
-### 🏗️ Infrastructure as Code & Configuration Management
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=terraform,ansible,docker" alt="Infrastructure as Code" />
-</a>
+### 🏗️ Infrastructure as Code (IaC)
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/HCL-5C4EE5?style=for-the-badge&logo=terraform&logoColor=white" alt="HCL" />
+</p>
 
-### ☸️ Containers & Cloud-Native Orchestration
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,openshift" alt="Containers & Orchestration" />
-</a>
+### 🔄 CI/CD & GitOps
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=jenkins,githubactions,github" alt="CI/CD & GitOps" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/GitOps-F05032?style=for-the-badge&logo=git&logoColor=white" alt="GitOps" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+</p>
 
-### 🔄 CI/CD, GitOps & Build Automation
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,github,maven,gradle" alt="CI/CD & Automation" />
-</a>
+### ☸️ Containerization & Orchestration
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Containers & Orchestration" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS EKS" />
+</p>
 
-### 🌐 Web Servers, Reverse Proxies & Ingress
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nginx,apache,cloudflare" alt="Web Servers & Proxies" />
-</a>
+### 🌐 Networking & Firewall Security
+<p>
+  <img src="https://img.shields.io/badge/Palo_Alto_NGFW-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Palo Alto NGFW" />
+  <img src="https://img.shields.io/badge/TCP%2FIP_%26_Routing-0052CC?style=for-the-badge" alt="TCP/IP & Routing" />
+  <img src="https://img.shields.io/badge/DNS_%26_DHCP-0078D4?style=for-the-badge" alt="DNS & DHCP" />
+  <img src="https://img.shields.io/badge/VLANs_%26_NAT_Rules-2E8B57?style=for-the-badge" alt="VLANs & NAT Rules" />
+  <img src="https://img.shields.io/badge/Network_Troubleshooting-37474F?style=for-the-badge" alt="Network Troubleshooting" />
+</p>
 
-### 📊 Observability, Monitoring & Logging
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,sentry" alt="Observability & Monitoring" />
-</a>
+### 🐧 Operating Systems & Scripting
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,ubuntu,redhat,bash,python" alt="Linux & Scripting" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash_%2F_Shell_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash / Shell Scripting" />
+</p>
 
-### 📬 Message Queues, Streaming & Caching
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=kafka,rabbitmq,redis" alt="Message Queues & Caching" />
-</a>
+### 📊 Monitoring, Logging & Troubleshooting
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring & Observability" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Infrastructure_Monitoring-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Infrastructure Monitoring" />
+  <img src="https://img.shields.io/badge/Log_Analysis-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Log Analysis" />
+  <img src="https://img.shields.io/badge/Application_Troubleshooting-455A64?style=for-the-badge" alt="Application Troubleshooting" />
+</p>
 
-### 🗄️ Databases & Persistent Storage
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,mongodb,sqlite,cassandra" alt="Databases" />
-</a>
+### 🎫 Ticketing, Incident Management & Version Control
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github" alt="Version Control" />
+  </a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Service_Request_Handling-2684FF?style=for-the-badge" alt="Service Request Handling" />
+  <img src="https://img.shields.io/badge/Incident_Support-D32F2F?style=for-the-badge" alt="Incident Support" />
+  <img src="https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git & GitHub" />
+</p>
 
-### 🔐 Security, Hardening & DevSecOps
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=kali,linux,redhat,ubuntu,debian" alt="Security & DevSecOps" />
-</a>
-
-### 🗄️ Version Control & Collaboration
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket" alt="Version Control & Collaboration" />
-</a>
-
-### 🖥️ Linux Distributions & Shell Environments
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,redhat,bash,powershell" alt="Linux & Shell" />
-</a>
-
-### 💻 Programming & Scripting Languages
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,ts,js,nodejs,r" alt="Programming Languages" />
-</a>
-
-### 🧠 Data Science, Machine Learning & MLOps
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda" alt="Data Science & ML" />
-</a>
+### 🗄️ Databases & Data Science
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,dynamodb,tensorflow,sklearn,opencv" alt="Databases & Data Science" />
+  </a>
+</p>
 
 ---
 
